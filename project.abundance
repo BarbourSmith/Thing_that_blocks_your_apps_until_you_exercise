@@ -19,18 +19,6 @@
       ]
     },
     {
-      "atomType": "Circle",
-      "x": 0.7989,
-      "y": 0.5042,
-      "uniqueID": "id-4",
-      "ioValues": [
-        {
-          "name": "diameter",
-          "ioValue": 10
-        }
-      ]
-    },
-    {
       "atomType": "GitHubMolecule",
       "x": 0.1123,
       "y": 0.7042,
@@ -7016,13 +7004,7 @@
       "scaleToProjectUnits": true
     }
   ],
-  "allConnectors": [
-    {
-      "ap2Name": "number or geometry",
-      "ap1ID": "id-4",
-      "ap2ID": "id-2"
-    }
-  ],
+  "allConnectors": [],
   "unitsKey": "MM",
   "fileTypeVersion": 1,
   "filetypeVersion": 1
