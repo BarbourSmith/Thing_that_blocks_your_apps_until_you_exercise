@@ -29,7 +29,7 @@ The loop leaves the antenna end along the bottom. Wrap it around the bar or weig
 - The module's antenna sits over the battery, so check BLE range.
 - Mold the sleeve in translucent silicone so the two status LEDs show through the lid's light holes. 
 
-![readme](/readmeid-2555.svg?v=n8t2x1x)
+![readme](/readmeid-2555.svg?v=n1wqwig)
 
 
 
