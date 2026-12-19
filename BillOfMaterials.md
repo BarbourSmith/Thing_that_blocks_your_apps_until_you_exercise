@@ -2,6 +2,6 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|LiPo battery 3.7 V, 502052 (52 x 20 x 5 mm) with JST plug|1|$0.00||
-|Pavloff V2 sensor board, assembled (PCBA)|1|$4.17|https://github.com/BarbourSmith/Pavloff|
-|Total: |2|$4.17| |
+|LiPo battery 3.7 V, 502052 (52 x 20 x 5 mm) with JST plug|2|$0.00||
+|Pavloff V2 sensor board, assembled (PCBA)|2|$8.34|https://github.com/BarbourSmith/Pavloff|
+|Total: |4|$8.34| |

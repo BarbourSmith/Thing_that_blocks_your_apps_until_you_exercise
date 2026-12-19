@@ -8,33 +8,47 @@
 
  # Pavloff V2 sensor enclosure
 
-A compact case for the Pavloff V2 workout sensor board (ESP32-C3 + LSM6DS3TR-C, 20 x 33.3 mm) and a 502052 LiPo. It is about 26 x 62.5 x 17 mm in its silicone sleeve, plus the strap.
+A compact case for the Pavloff V2 workout sensor board (ESP32-C3 + LSM6DS3TR-C, 20 x 33.3 mm) and a 502052 LiPo. It is about 26 x 62.5 x 17 mm in its silicone sleeve, plus the strap. There are two versions of the printed case with the same outside, so the same sleeve fits both. They're shown side by side: the two-part version on the left, the print-in-place version on the right.
 
 ## Parts
-- **Pavloff V2 Board**: the assembled PCBA, one BOM item. KiCad source: Electronics/V2 in the Pavloff repository. The model places every fitted component at its KiCad position:
-  - the ESP32-C3-WROOM-02 module with its shield can, castellations and antenna
-  - the USB-C receptacle, the JST battery header and the reset switch
-  - the red charge LED and blue status LED
-  - the IMU, the regulator and the charger
-  - 12 resistors and 9 capacitors
-  - the bottom test pads and silkscreen
+- **Pavloff V2 Board**: the assembled PCBA, one BOM item. KiCad source: Electronics/V2 in the Pavloff repository. The model places every fitted component at its KiCad position.
 - **Battery**: 3.7 V 502052 LiPo (52 x 20 x 5 mm), copied from Weight-Clamp.
-- **Battery Leads**: the battery's red (VBAT) and black (GND) leads and its 2-pin JST plug, all supplied with the battery. The leads leave the battery end, pass under the board-stop rib through its notch, loop up at the case end and plug into J2.
-- **Hard Case**: Case Bottom (tray) and Case Top (lid), 3D printed. The bottom's 0.6 mm tongue presses into the lid's skirt with zero clearance (press fit).
-- **Silicone Sleeve**: a 1.5 mm skin over the hard case. It has a bottom window for fitting it on, the USB-C opening, a nub over the reset switch, and the stretch loop.
+- **Battery Leads**: the battery's red (VBAT) and black (GND) leads and its 2-pin JST plug, supplied with the battery.
+- **Hard Case** (two-part version): Case Bottom (tray) and Case Top (lid), 3D printed. The bottom's 0.6 mm tongue presses into the lid's skirt (press fit).
+- **Print-in-Place Case** (one-piece version): printed in one go with a pause to drop the electronics in. See below.
+- **Silicone Sleeve**: a 1.5 mm skin with a bottom window for fitting it on, the USB-C opening, a nub over the reset switch, and the stretch loop.
 
-## Assembly
+## Two-part version: assembly
 1. Stick the battery into Case Bottom with thin foam tape and feed its leads through the rib notch. Plug it into J2 and lay the board on the battery, USB edge against the stop rib.
 2. Press Case Top on.
 3. Stretch the sleeve over the case through its bottom window, with the nub in the lid's switch hole.
+
+## Print-in-place version
+The electronics go in upside down, so the last layers print flat across the battery.
+1. Export the STL from the Export atom in Print-in-Place Version > Print-in-Place Case. It is already in print orientation: lid side on the bed, cavity facing up.
+2. Slice with 0.2 mm layers and add a pause after the layer that ends at **13.2 mm**, before the cap starts.
+3. At the pause:
+   - Plug the battery into J2.
+   - Lay the board in components-down, with the USB-C toward the port opening. The module rests on its two ribs, and the USB-C and JST header rest on their pads.
+   - Drop the leads into the rib notch.
+   - Lay the battery flat on the back of the board. Use no foam tape, or tape no thicker than 0.1 mm. The battery then sits about 0.4 mm below the pause height. Nothing may stick up above the rim.
+4. Resume. The last 0.9 mm prints straight across the battery and closes the case.
+
+The pre-pause part needs no supports. Ribs and pads hold the upside-down board level, a shelf carries the battery past the end of the board, and posts carry the board-stop rib. The longest bridge is the 13 mm span over the USB-C opening.
+
+**Cautions:** this prints hot plastic directly onto a LiPo pouch.
+- Use PLA, with a strip of Kapton tape over the battery.
+- Have the battery at storage charge (about 3.8 V).
+- Watch the first layers after the pause.
+- The board and battery can't be removed afterwards. Use the two-part version if they need to be serviceable.
 
 ## Using the loop
 The loop leaves the antenna end along the bottom. Wrap it around the bar or weight and push its hole over the mushroom peg below the USB port. Set StrapLength on Silicone Sleeve for bigger bars (default 90 mm).
 
 ## Notes
-- J2's plug enters from the same board edge as the USB-C port. The case therefore leaves a 4.5 mm bay at that end for the plug and lead loop, and the USB-C port sits about 7 mm deep behind a 13 x 6.6 mm opening. Cables with standard overmolds (up to 12.35 x 6.5 mm) fit.
+- J2's plug enters from the same board edge as the USB-C port. The case therefore leaves a 4.5 mm bay at that end, and the USB-C port sits about 7 mm deep behind a 13 x 6.6 mm opening. Cables with standard overmolds (up to 12.35 x 6.5 mm) fit.
 - The module's antenna sits over the battery, so check BLE range.
-- Mold the sleeve in translucent silicone so the two status LEDs show through the lid's light holes. 
+- Mold the sleeve in translucent silicone so the status LEDs show through the light holes. 
 
 ![readme](/readmeid-2555.svg?v=o3312b)
 
