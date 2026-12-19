@@ -1375,8 +1375,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1967,
-      "y": 0.3928,
+      "x": 0.1951,
+      "y": 0.3782,
       "uniqueID": "id-1881",
       "name": "Case Outline",
       "topLevel": false,
@@ -1694,8 +1694,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3213,
-      "y": 0.3928,
+      "x": 0.3196,
+      "y": 0.2408,
       "uniqueID": "id-1956",
       "name": "Hard Case",
       "ioValues": [
@@ -3253,7 +3253,7 @@
     {
       "atomType": "Assembly",
       "x": 0.4458,
-      "y": 0.515,
+      "y": 0.4236,
       "uniqueID": "id-2230",
       "ioValues": [
         {
@@ -3271,13 +3271,17 @@
         {
           "name": "Shape3",
           "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape4",
+          "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
     },
     {
       "atomType": "Molecule",
-      "x": 0.3213,
-      "y": 0.2705,
+      "x": 0.3196,
+      "y": 0.3933,
       "uniqueID": "id-2240",
       "name": "Silicone Sleeve",
       "ioValues": [
@@ -3299,7 +3303,7 @@
         {
           "atomType": "Output",
           "x": 0.98,
-          "y": 0.5,
+          "y": 0.6605,
           "uniqueID": "id-2242",
           "ioValues": [
             {
@@ -3338,7 +3342,7 @@
         {
           "atomType": "Molecule",
           "x": 0.131,
-          "y": 0.5222,
+          "y": 0.484,
           "uniqueID": "id-2253",
           "name": "Sleeve Body",
           "ioValues": [
@@ -4323,6 +4327,499 @@
             }
           ],
           "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.131,
+          "y": 0.284,
+          "uniqueID": "id-2461",
+          "name": "Sleeve Cutouts",
+          "ioValues": [
+            {
+              "name": "Outline",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5222,
+              "uniqueID": "id-2463",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0214,
+              "y": 0.1297,
+              "uniqueID": "id-2465",
+              "name": "Outline",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.131,
+              "y": 0.4222,
+              "uniqueID": "id-2471",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 14.1
+                }
+              ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.131,
+              "y": 0.6222,
+              "uniqueID": "id-2475",
+              "name": "Bottom Window",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-2477",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "GitHubMolecule",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-2485",
+                  "name": "Rounded_Rectangle",
+                  "ioValues": [
+                    {
+                      "name": "X_Length",
+                      "ioValue": 15
+                    },
+                    {
+                      "name": "Y_Length",
+                      "ioValue": 40
+                    },
+                    {
+                      "name": "Radius",
+                      "ioValue": 3
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-2480",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0214,
+                      "y": 0.1297,
+                      "uniqueID": "id-2481",
+                      "name": "X_Length",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0214,
+                      "y": 0.2075,
+                      "uniqueID": "id-2482",
+                      "name": "Y_Length",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0214,
+                      "y": 0.2853,
+                      "uniqueID": "id-2483",
+                      "name": "Radius",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Code",
+                      "x": 0.4967,
+                      "y": 0.6479,
+                      "uniqueID": "id-2484",
+                      "ioValues": [
+                        {
+                          "name": "width",
+                          "ioValue": 15
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 40
+                        },
+                        {
+                          "name": "cornerRadius",
+                          "ioValue": 3
+                        }
+                      ],
+                      "interpreterVersion": 1,
+                      "code": "function run(\n  width: number = 40,\n  height: number = 30,\n  cornerRadius: number = 5,\n): Assembly {\n  // Create a 2D rounded rectangle sketch\n  const roundedRect = replicad.drawRoundedRectangle(width, height, cornerRadius);\n\n  return new Assembly({\n    geometry: roundedRect,\n    tags: [],\n    bom: [`Rounded rectangle ${width}×${height} mm, r=${cornerRadius} mm`],\n  });\n}",
+                      "compiledCode": "\"use strict\";\nfunction run(width = 40, height = 30, cornerRadius = 5) {\n    // Create a 2D rounded rectangle sketch\n    const roundedRect = replicad.drawRoundedRectangle(width, height, cornerRadius);\n    return new Assembly({\n        geometry: roundedRect,\n        tags: [],\n        bom: [`Rounded rectangle ${width}×${height} mm, r=${cornerRadius} mm`],\n    });\n}\n"
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "width",
+                      "ap1ID": "id-2481",
+                      "ap2ID": "id-2484"
+                    },
+                    {
+                      "ap2Name": "height",
+                      "ap1ID": "id-2482",
+                      "ap2ID": "id-2484"
+                    },
+                    {
+                      "ap2Name": "cornerRadius",
+                      "ap1ID": "id-2483",
+                      "ap2ID": "id-2484"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-2484",
+                      "ap2ID": "id-2480"
+                    }
+                  ],
+                  "parentRepo": {
+                    "owner": "BarbourSmith",
+                    "repoName": "Rounded_Rectangle",
+                    "privateRepo": false,
+                    "dateModified": "739937"
+                  },
+                  "lastReloadedFromGithubAt": 1797638355416,
+                  "unitsKey": "Unitless",
+                  "fileTypeVersion": 1,
+                  "scaleToProjectUnits": true
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.36,
+                  "y": 0.5,
+                  "uniqueID": "id-2500",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 3
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-2504",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 29.75
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": -2
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2485",
+                  "ap2ID": "id-2500"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2500",
+                  "ap2ID": "id-2504"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-2504",
+                  "ap2ID": "id-2477"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Fusion",
+              "x": 0.5555,
+              "y": 0.5222,
+              "uniqueID": "id-2510",
+              "ioValues": [
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "unionType": "Fusion"
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2465",
+              "ap2ID": "id-2471"
+            },
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-2471",
+              "ap2ID": "id-2510"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-2475",
+              "ap2ID": "id-2510"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-2510",
+              "ap2ID": "id-2463"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.414,
+          "y": 0.7605,
+          "uniqueID": "id-2517",
+          "name": "Button Nub",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-2519",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Circle",
+              "x": 0.05,
+              "y": 0.5,
+              "uniqueID": "id-2521",
+              "ioValues": [
+                {
+                  "name": "diameter",
+                  "ioValue": 2.6
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.36,
+              "y": 0.5,
+              "uniqueID": "id-2524",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 3.4
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.67,
+              "y": 0.5,
+              "uniqueID": "id-2528",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 4.2
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 22.3
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 10.7
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2521",
+              "ap2ID": "id-2524"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2524",
+              "ap2ID": "id-2528"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-2528",
+              "ap2ID": "id-2519"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Difference",
+          "x": 0.2725,
+          "y": 0.3547,
+          "uniqueID": "id-2534",
+          "ioValues": [
+            {
+              "name": "retain",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "remove",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Fusion",
+          "x": 0.5555,
+          "y": 0.6605,
+          "uniqueID": "id-2538",
+          "ioValues": [
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "unionType": "Fusion"
+        },
+        {
+          "atomType": "Tag",
+          "x": 0.697,
+          "y": 0.6605,
+          "uniqueID": "id-2544",
+          "name": "Silicone Sleeve",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "tags": [
+            "Silicone Sleeve"
+          ]
+        },
+        {
+          "atomType": "Color",
+          "x": 0.8385,
+          "y": 0.6605,
+          "uniqueID": "id-2547",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "selectedColor": "Teal"
+        },
+        {
+          "atomType": "Difference",
+          "x": 0.414,
+          "y": 0.5605,
+          "uniqueID": "id-2551",
+          "ioValues": [
+            {
+              "name": "retain",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "remove",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Export",
+          "x": 0.8618,
+          "y": 0.3059,
+          "uniqueID": "id-2557",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "File Type",
+              "ioValue": "STEP",
+              "currentEquation": "STEP"
+            },
+            {
+              "name": "Resolution (dpi)",
+              "ioValue": 96
+            },
+            {
+              "name": "STL Tolerance",
+              "ioValue": 0.05
+            },
+            {
+              "name": "Part Name",
+              "ioValue": "Silicone Sleeve",
+              "currentEquation": "Silicone Sleeve"
+            }
+          ],
+          "type": null,
+          "resolution": 96,
+          "importIndex": 0,
+          "partName": "Silicone Sleeve"
         }
       ],
       "allConnectors": [
@@ -4332,12 +4829,82 @@
           "ap2ID": "id-2253"
         },
         {
+          "ap2Name": "Outline",
+          "ap1ID": "id-2244",
+          "ap2ID": "id-2461"
+        },
+        {
+          "ap2Name": "remove",
+          "ap1ID": "id-2247",
+          "ap2ID": "id-2551"
+        },
+        {
           "ap2Name": "StrapLength",
           "ap1ID": "id-2250",
           "ap2ID": "id-2253"
+        },
+        {
+          "ap2Name": "retain",
+          "ap1ID": "id-2253",
+          "ap2ID": "id-2534"
+        },
+        {
+          "ap2Name": "remove",
+          "ap1ID": "id-2461",
+          "ap2ID": "id-2534"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-2517",
+          "ap2ID": "id-2538"
+        },
+        {
+          "ap2Name": "retain",
+          "ap1ID": "id-2534",
+          "ap2ID": "id-2551"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-2538",
+          "ap2ID": "id-2544"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-2544",
+          "ap2ID": "id-2547"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-2547",
+          "ap2ID": "id-2242"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-2547",
+          "ap2ID": "id-2557"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-2551",
+          "ap2ID": "id-2538"
         }
       ],
       "fileTypeVersion": 1
+    },
+    {
+      "atomType": "Readme",
+      "x": 0.5703,
+      "y": 0.3625,
+      "uniqueID": "id-2555",
+      "name": "README",
+      "ioValues": [
+        {
+          "name": "value",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "readMeText": "# Pavloff V2 sensor enclosure\n\nA compact case for the Pavloff V2 workout sensor board (ESP32-C3 + LSM6DS3TR-C, 20 x 33.3 mm) and a 502052 LiPo. It is about 26 x 62.5 x 17 mm in its silicone sleeve, plus the strap.\n\n## Parts\n- **Pavloff V2 Board**: the assembled PCBA, one BOM item. KiCad source: Electronics/V2 in the Pavloff repository.\n- **Battery**: 3.7 V 502052 LiPo (52 x 20 x 5 mm), copied from Weight-Clamp. It needs a 2-pin JST plug that mates with the board's JST header (J2).\n- **Hard Case**: Case Bottom (tray) and Case Top (lid), 3D printed. The bottom's 0.6 mm tongue presses into the lid's skirt with zero clearance (press fit).\n- **Silicone Sleeve**: a 1.5 mm skin over the hard case. It has a bottom window for fitting it on, the USB-C opening, a nub over the reset switch, and the stretch loop.\n\n## Assembly\n1. Stick the battery into Case Bottom with thin foam tape. Plug it into J2 and lay the board on the battery, USB edge against the stop rib.\n2. Press Case Top on.\n3. Stretch the sleeve over the case through its bottom window, with the nub in the lid's switch hole.\n\n## Using the loop\nThe loop leaves the antenna end along the bottom. Wrap it around the bar or weight and push its hole over the mushroom peg below the USB port. Set StrapLength on Silicone Sleeve for bigger bars (default 90 mm).\n\n## Notes\n- J2's plug enters from the same board edge as the USB-C port. The case therefore leaves a 4.5 mm bay at that end, and the USB-C port sits about 7 mm deep behind a 13 x 6.6 mm opening. Cables with standard overmolds (up to 12.35 x 6.5 mm) fit.\n- The module's antenna sits over the battery, so check BLE range.\n- Mold the sleeve in translucent silicone so the two status LEDs show through the lid's light holes.",
+      "global": true
     }
   ],
   "allConnectors": [
@@ -4375,6 +4942,16 @@
       "ap2Name": "number or geometry",
       "ap1ID": "id-2230",
       "ap2ID": "id-2"
+    },
+    {
+      "ap2Name": "value",
+      "ap1ID": "id-2230",
+      "ap2ID": "id-2555"
+    },
+    {
+      "ap2Name": "Shape3",
+      "ap1ID": "id-2240",
+      "ap2ID": "id-2230"
     }
   ],
   "unitsKey": "MM",
