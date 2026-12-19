@@ -11,13 +11,20 @@
 A compact case for the Pavloff V2 workout sensor board (ESP32-C3 + LSM6DS3TR-C, 20 x 33.3 mm) and a 502052 LiPo. It is about 26 x 62.5 x 17 mm in its silicone sleeve, plus the strap.
 
 ## Parts
-- **Pavloff V2 Board**: the assembled PCBA, one BOM item. KiCad source: Electronics/V2 in the Pavloff repository.
-- **Battery**: 3.7 V 502052 LiPo (52 x 20 x 5 mm), copied from Weight-Clamp. It needs a 2-pin JST plug that mates with the board's JST header (J2).
+- **Pavloff V2 Board**: the assembled PCBA, one BOM item. KiCad source: Electronics/V2 in the Pavloff repository. The model places every fitted component at its KiCad position:
+  - the ESP32-C3-WROOM-02 module with its shield can, castellations and antenna
+  - the USB-C receptacle, the JST battery header and the reset switch
+  - the red charge LED and blue status LED
+  - the IMU, the regulator and the charger
+  - 12 resistors and 9 capacitors
+  - the bottom test pads and silkscreen
+- **Battery**: 3.7 V 502052 LiPo (52 x 20 x 5 mm), copied from Weight-Clamp.
+- **Battery Leads**: the battery's red (VBAT) and black (GND) leads and its 2-pin JST plug, all supplied with the battery. The leads leave the battery end, pass under the board-stop rib through its notch, loop up at the case end and plug into J2.
 - **Hard Case**: Case Bottom (tray) and Case Top (lid), 3D printed. The bottom's 0.6 mm tongue presses into the lid's skirt with zero clearance (press fit).
 - **Silicone Sleeve**: a 1.5 mm skin over the hard case. It has a bottom window for fitting it on, the USB-C opening, a nub over the reset switch, and the stretch loop.
 
 ## Assembly
-1. Stick the battery into Case Bottom with thin foam tape. Plug it into J2 and lay the board on the battery, USB edge against the stop rib.
+1. Stick the battery into Case Bottom with thin foam tape and feed its leads through the rib notch. Plug it into J2 and lay the board on the battery, USB edge against the stop rib.
 2. Press Case Top on.
 3. Stretch the sleeve over the case through its bottom window, with the nub in the lid's switch hole.
 
@@ -25,11 +32,11 @@ A compact case for the Pavloff V2 workout sensor board (ESP32-C3 + LSM6DS3TR-C, 
 The loop leaves the antenna end along the bottom. Wrap it around the bar or weight and push its hole over the mushroom peg below the USB port. Set StrapLength on Silicone Sleeve for bigger bars (default 90 mm).
 
 ## Notes
-- J2's plug enters from the same board edge as the USB-C port. The case therefore leaves a 4.5 mm bay at that end, and the USB-C port sits about 7 mm deep behind a 13 x 6.6 mm opening. Cables with standard overmolds (up to 12.35 x 6.5 mm) fit.
+- J2's plug enters from the same board edge as the USB-C port. The case therefore leaves a 4.5 mm bay at that end for the plug and lead loop, and the USB-C port sits about 7 mm deep behind a 13 x 6.6 mm opening. Cables with standard overmolds (up to 12.35 x 6.5 mm) fit.
 - The module's antenna sits over the battery, so check BLE range.
 - Mold the sleeve in translucent silicone so the two status LEDs show through the lid's light holes. 
 
-![readme](/readmeid-2555.svg?v=n1wqwig)
+![readme](/readmeid-2555.svg?v=o3312b)
 
 
 
