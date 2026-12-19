@@ -12377,6 +12377,25 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
+    },
+    {
+      "atomType": "ExtractTag",
+      "x": 0.5126,
+      "y": 0.8385,
+      "uniqueID": "id-5600",
+      "name": "Extract Print-in-Place Case",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "tagIndex": 0,
+      "selectedTags": [
+        "Print-in-Place Case"
+      ],
+      "includeUntagged": false,
+      "notKeepOut": false
     }
   ],
   "allConnectors": [
@@ -12474,6 +12493,11 @@
       "ap2Name": "Shape2",
       "ap1ID": "id-5284",
       "ap2ID": "id-5555"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-5284",
+      "ap2ID": "id-5600"
     },
     {
       "ap2Name": "number or geometry",
