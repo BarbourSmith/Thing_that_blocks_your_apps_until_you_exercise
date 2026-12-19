@@ -4893,8 +4893,8 @@
     },
     {
       "atomType": "Readme",
-      "x": 0.5703,
-      "y": 0.3625,
+      "x": 0.5714,
+      "y": 0.2465,
       "uniqueID": "id-2555",
       "name": "README",
       "ioValues": [
@@ -4905,6 +4905,270 @@
       ],
       "readMeText": "# Pavloff V2 sensor enclosure\n\nA compact case for the Pavloff V2 workout sensor board (ESP32-C3 + LSM6DS3TR-C, 20 x 33.3 mm) and a 502052 LiPo. It is about 26 x 62.5 x 17 mm in its silicone sleeve, plus the strap.\n\n## Parts\n- **Pavloff V2 Board**: the assembled PCBA, one BOM item. KiCad source: Electronics/V2 in the Pavloff repository.\n- **Battery**: 3.7 V 502052 LiPo (52 x 20 x 5 mm), copied from Weight-Clamp. It needs a 2-pin JST plug that mates with the board's JST header (J2).\n- **Hard Case**: Case Bottom (tray) and Case Top (lid), 3D printed. The bottom's 0.6 mm tongue presses into the lid's skirt with zero clearance (press fit).\n- **Silicone Sleeve**: a 1.5 mm skin over the hard case. It has a bottom window for fitting it on, the USB-C opening, a nub over the reset switch, and the stretch loop.\n\n## Assembly\n1. Stick the battery into Case Bottom with thin foam tape. Plug it into J2 and lay the board on the battery, USB edge against the stop rib.\n2. Press Case Top on.\n3. Stretch the sleeve over the case through its bottom window, with the nub in the lid's switch hole.\n\n## Using the loop\nThe loop leaves the antenna end along the bottom. Wrap it around the bar or weight and push its hole over the mushroom peg below the USB port. Set StrapLength on Silicone Sleeve for bigger bars (default 90 mm).\n\n## Notes\n- J2's plug enters from the same board edge as the USB-C port. The case therefore leaves a 4.5 mm bay at that end, and the USB-C port sits about 7 mm deep behind a 13 x 6.6 mm opening. Cables with standard overmolds (up to 12.35 x 6.5 mm) fit.\n- The module's antenna sits over the battery, so check BLE range.\n- Mold the sleeve in translucent silicone so the two status LEDs show through the lid's light holes.",
       "global": true
+    },
+    {
+      "atomType": "GitHubMolecule",
+      "x": 0.5866,
+      "y": 0.7025,
+      "uniqueID": "id-3852",
+      "name": "Cross-Section",
+      "ioValues": [
+        {
+          "name": "Offset",
+          "ioValue": 0
+        },
+        {
+          "name": "Angle X",
+          "ioValue": 90
+        },
+        {
+          "name": "Angle Z",
+          "ioValue": 90,
+          "currentEquation": "90"
+        },
+        {
+          "name": "Angle Y",
+          "ioValue": 0
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-3841",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0214,
+          "y": 0.1297,
+          "uniqueID": "id-3842",
+          "name": "Geometry",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0214,
+          "y": 0.2075,
+          "uniqueID": "id-3843",
+          "name": "Offset",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0214,
+          "y": 0.2853,
+          "uniqueID": "id-3844",
+          "name": "Angle X",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0214,
+          "y": 0.3632,
+          "uniqueID": "id-3845",
+          "name": "Angle Z",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0214,
+          "y": 0.441,
+          "uniqueID": "id-3846",
+          "name": "Angle Y",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Rectangle",
+          "x": 0.1786,
+          "y": 0.3611,
+          "uniqueID": "id-3847",
+          "ioValues": [
+            {
+              "name": "x length",
+              "ioValue": 40000
+            },
+            {
+              "name": "y length",
+              "ioValue": 40000
+            }
+          ]
+        },
+        {
+          "atomType": "Extrude",
+          "x": 0.2824,
+          "y": 0.4847,
+          "uniqueID": "id-3848",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 4000
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.3452,
+          "y": 0.6713,
+          "uniqueID": "id-3849",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 0
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0
+            },
+            {
+              "name": "zDist",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.4094,
+          "y": 0.8301,
+          "uniqueID": "id-3850",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 90
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 0
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": 90
+            }
+          ]
+        },
+        {
+          "atomType": "Difference",
+          "x": 0.5238,
+          "y": 0.2423,
+          "uniqueID": "id-3851",
+          "ioValues": [
+            {
+              "name": "retain",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "remove",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "retain",
+          "ap1ID": "id-3842",
+          "ap2ID": "id-3851"
+        },
+        {
+          "ap2Name": "zDist",
+          "ap1ID": "id-3843",
+          "ap2ID": "id-3849"
+        },
+        {
+          "ap2Name": "x-axis degrees",
+          "ap1ID": "id-3844",
+          "ap2ID": "id-3850"
+        },
+        {
+          "ap2Name": "z-axis degrees",
+          "ap1ID": "id-3845",
+          "ap2ID": "id-3850"
+        },
+        {
+          "ap2Name": "y-axis degrees",
+          "ap1ID": "id-3846",
+          "ap2ID": "id-3850"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3847",
+          "ap2ID": "id-3848"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3848",
+          "ap2ID": "id-3849"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3849",
+          "ap2ID": "id-3850"
+        },
+        {
+          "ap2Name": "remove",
+          "ap1ID": "id-3850",
+          "ap2ID": "id-3851"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-3851",
+          "ap2ID": "id-3841"
+        }
+      ],
+      "parentRepo": {
+        "contentURL": "https://raw.githubusercontent.com/BarbourSmith/Cross-Section/master/project.abundance?sanitize=true",
+        "dateCreated": "2025-02-04T20:50:02Z",
+        "dateModified": "2026-01-23T18:20:41Z",
+        "description": "Takes a cross section of the input",
+        "forks": 0,
+        "githubMoleculesUsed": [],
+        "html_url": "https://github.com/BarbourSmith/Cross-Section",
+        "lastFoundGit": "2026-12-18T18:23:39.014Z",
+        "likes": 0,
+        "owner": "BarbourSmith",
+        "pngURL": "https://raw.githubusercontent.com/BarbourSmith/Cross-Section/master/project.png?sanitize=true",
+        "privateRepo": false,
+        "pullRequests": [],
+        "ranking": 3,
+        "readme": "https://raw.githubusercontent.com/BarbourSmith/Cross-Section/master/README.md?sanitize=true",
+        "searchField": "cross-section barboursmith takes a cross section of the input ",
+        "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Cross-Section/master/project.svg?sanitize=true",
+        "topMoleculeID": "",
+        "topics": [],
+        "userRanking": 0,
+        "userSetAsThumbnail": false,
+        "yyyy": 2025,
+        "repoName": "Cross-Section",
+        "isLocal": false
+      },
+      "lastReloadedFromGithubAt": 1797638599189,
+      "unitsKey": "MM",
+      "fileTypeVersion": 1,
+      "scaleToProjectUnits": true
     }
   ],
   "allConnectors": [
@@ -4947,6 +5211,11 @@
       "ap2Name": "value",
       "ap1ID": "id-2230",
       "ap2ID": "id-2555"
+    },
+    {
+      "ap2Name": "Geometry",
+      "ap1ID": "id-2230",
+      "ap2ID": "id-3852"
     },
     {
       "ap2Name": "Shape3",
