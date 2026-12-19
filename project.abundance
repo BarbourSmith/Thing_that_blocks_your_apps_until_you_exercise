@@ -1694,8 +1694,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3196,
-      "y": 0.2408,
+      "x": 0.3525,
+      "y": 0.187,
       "uniqueID": "id-1956",
       "name": "Hard Case",
       "ioValues": [
@@ -3170,8 +3170,8 @@
         },
         {
           "atomType": "ExtractTag",
-          "x": 0.697,
-          "y": 0.5,
+          "x": 0.7057,
+          "y": 0.5042,
           "uniqueID": "id-2227",
           "name": "Extract Case Top, Case Bottom",
           "ioValues": [
@@ -5169,6 +5169,59 @@
       "unitsKey": "MM",
       "fileTypeVersion": 1,
       "scaleToProjectUnits": true
+    },
+    {
+      "atomType": "ExtractTag",
+      "x": 0.6488,
+      "y": 0.3484,
+      "uniqueID": "id-3886",
+      "name": "Extract Case Bottom",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "tagIndex": 0,
+      "selectedTags": [
+        "Case Bottom"
+      ],
+      "includeUntagged": false,
+      "notKeepOut": false
+    },
+    {
+      "atomType": "Export",
+      "x": 0.756,
+      "y": 0.2408,
+      "uniqueID": "id-3889",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "Thing_that_blocks_your_apps_until_you_exercise",
+          "currentEquation": "Thing_that_blocks_your_apps_until_you_exercise"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "Thing_that_blocks_your_apps_until_you_exercise"
     }
   ],
   "allConnectors": [
@@ -5218,9 +5271,19 @@
       "ap2ID": "id-3852"
     },
     {
+      "ap2Name": "geometry",
+      "ap1ID": "id-2230",
+      "ap2ID": "id-3886"
+    },
+    {
       "ap2Name": "Shape3",
       "ap1ID": "id-2240",
       "ap2ID": "id-2230"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-3886",
+      "ap2ID": "id-3889"
     }
   ],
   "unitsKey": "MM",
